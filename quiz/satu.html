@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Form Pemesanan Ringkas - Poliban Digicraft</title>
+</head>
+<body>
+    <!-- Bagian Kepala Halaman (Header & Navigasi)-->
+    <header>
+      <h1><center>Form Pemesanan Ringkas - Poliban Digicraft &nbsp;&nbsp;&nbsp;<small><a href="../kontak.html"> Kembali ke Beranda</a></small></h1>
+    
+      <hr>
+    </header>
+    <main>
+    <p>
+    <img src="../Gambar/Portofolio.jpg" alt="Price list layanan" width="250"
+    <br>
+    <em>Deskripsi singkat tentang produk atau layanan yang disarankan</em>
+    </p>
+    <table border="1" cellpadding="10" cellspacing="0" width="100%" height="200px">
+        <thead>
+            <tr bgcolor="#E0F7FA">
+            
+                <th>Package Name</th>
+                <th>Price</th> 
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <!-- Kategori Web Menggabungkan 2 Baris Vertikal Menggunakan Rowspan-->
+                <td>Paket Basic</td>
+                <td>Rp 50.000</td>
+            </tr>
+            <tr>
+                <td>Paket Standar</td>
+                <td>Rp 100.000</td> 
+            </tr>
+            <tr>
+                <td>Paket Premium</td>
+                <td>Rp 150.000</td>
+            </tr>
+        </tbody>
+    </table>
+    <br>
+    </main>
+</header>
+<main>
+    <form action="#" method="post">
+    <fieldset>
+                <legend><b>Formulir Pemesanan</b></legend>
+                <br>
+                <label for="nama_lengkap">Nama Lengkap :</label>
+                <input type="text" name="nama_lengkap" id="nama_lengkap" size=""40"  required>
+                <br><br>
+
+                <label for="email_pemesan"> Email:</label>
+                <input type="email" name="email_pemesan" id="email_pemesan" 
+                placeholder="Email" size="40" required>
+                <br><br>
+
+                <label for="pilih_paket">Paket:</label>
+                <select name="pilih_paket" id="pilih_paket" required> 
+                    <option value="">-- Pilih Paket --</option>
+                    <option value="Silver">Paket Basic (Rp. 50.000)</option>
+                    <option value="Gold">Paket Standar (Rp. 100.000)</option>
+                    <option value="Platinum">Paket Premium (Rp. 150.000)</option>
+                </select>
+                <br><br>
+
+                <button type="submit"><b>Kirim Pesanan</b></button>
+     </fieldset> 
+    </form>
+    </main>
