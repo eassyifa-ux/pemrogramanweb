@@ -3,23 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Katalog Produk & Portofolio - Poliban Digicraft Studio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <!-- Bagian Kepala Halaman (Header & Navigasi)-->
     <header>
-        <h1>Poliban Digicraft Studio</h1>
-        <p>Solusi Transformasi Bisnis Digital Anda di Banjarmasin</p>
-        <nav>
-            <a href="biodata syf.html">Tentang Founder</a> |
-            <a href="produk.html"><b>Katalog Jasa & Paket Harga</b></a> |
-            <a href="kontak.html">Kontak & Pemesanan</a> 
-
-        </nav>
-        <hr>
+        <div class="container" > 
+            <h1>Poliban Digicraft Studio</h1>
+            <p>Solusi Transformasi Bisnis Digital Anda di Banjarmasin</p>
+            <nav>
+                <a href="biodata syf.html">Tentang Founder</a> |
+                <a href="produk.html" class="active">Katalog Jasa & Paket Harga</a> |
+                <a href="kontak.html">Kontak & Pemesanan</a> 
+            </nav>
+        </div>
+        
     </header>
-<section>
-    <h2>Portofolio & Karya Unggulan Kami</h2>
+    <main class="container">
+<section class="section">
+    <h2 class="section-title">Portofolio & Karya Unggulan Kami</h2>
+    <h2>
+        <p class="section-subtitle">Beberapa proyek digital yang telah kami selesaikan untuk UMKM lokal. </p>
 
     <!-- Menampilkan Gambar Mockup (Gunakan gambar yang ada 
      di folder komputer anda)-->
@@ -44,7 +49,7 @@
 
     <table border="1" cellpadding="10" cellspacing="0">
         <thead>
-            <tr> bgcolor="#008080"
+            <tr bgcolor= "#008080" >
                 <!--Judul Tabel Menggunakan Colspan Agar Memanjang di 4 kolom-->
                 <th colspan="4"><font color="white">DAFTAR HARGA JASA DIGITAL</font></th>
             </tr>
