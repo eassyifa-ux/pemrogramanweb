@@ -1,0 +1,39 @@
+/* 1. CSS VARIABLES */
+:root {
+    --primary-color: #004500;
+    --primary-dark: #005A5A;
+    --accent-color: #FF9800;
+    --secondary-color: #1A252C;
+    --bg-light: #a1faa9;
+    --white: #FFFFFF;
+    --black:var(--black)
+    --text-muted: #666666;
+    --border-color: #130101;
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.15);
+    --transition-fast: all 0.3s ease;
+}
+
+/* 2. CSS RESET & GLOBAL STYLES */
+body {
+    font-family: 'Times New Roman', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--secondary-color);
+    background-color: var(--bg-light);
+}
+
+/* 3. TABEL */
+table, th, td {
+    border: 1px solid var(--border-color);
+    border-collapse: collapse;
+}
+th {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 10px;
+    text-align: left;
+}
+table {
+    background-color: var(--white);
+}
+
